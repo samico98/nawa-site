@@ -1,0 +1,58 @@
+/* NAWA public pages: home, privacy, terms. Plain HTML/CSS, no scripts, no trackers, no external requests. */
+:root {
+  --green: #286B52;
+  --green-dark: #1F2A24;
+  --leaf: #A8C5AE;
+  --gold: #D4A64A;
+  --bg: #F7F5EF;
+  --card: #FFFFFF;
+  --ink: #1F2A24;
+  --muted: #5B6B62;
+  --line: #E3E0D6;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #141A17; --card: #1C2420; --ink: #EEF2EE; --muted: #A9B8AF; --line: #2C3832; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, "Noto Sans Arabic", sans-serif;
+  line-height: 1.85;
+  font-size: 17px;
+}
+a { color: var(--green); }
+@media (prefers-color-scheme: dark) { a { color: var(--leaf); } }
+.wrap { max-width: 760px; margin: 0 auto; padding: 24px 20px 48px; }
+.draft {
+  background: #FFF4D6; color: #5A4300; border: 1px solid var(--gold);
+  border-radius: 12px; padding: 10px 14px; font-size: 15px; margin-bottom: 20px;
+}
+header.top { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+header.top img { width: 44px; height: 44px; }
+header.top a { text-decoration: none; color: inherit; font-weight: 700; font-size: 20px; }
+nav.links { display: flex; flex-wrap: wrap; gap: 16px; font-size: 15px; margin: 4px 0 24px; }
+h1 { font-size: 30px; line-height: 1.4; margin: 8px 0 4px; }
+h2 { font-size: 21px; margin: 32px 0 8px; color: var(--green); }
+@media (prefers-color-scheme: dark) { h2 { color: var(--leaf); } }
+.meta { color: var(--muted); font-size: 15px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; margin: 12px 0; }
+ul { padding-inline-start: 22px; margin: 6px 0; }
+li { margin: 4px 0; }
+.hero { text-align: center; padding: 28px 0 8px; }
+.hero img { width: 96px; height: 96px; }
+.slogan { color: var(--gold); font-weight: 700; font-size: 20px; margin: 4px 0 12px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+.grid .card { margin: 0; }
+.grid .card strong { display: block; margin-bottom: 4px; }
+.price { text-align: center; }
+.price .amount { font-size: 26px; font-weight: 700; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th, td { text-align: start; padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight: 600; }
+.todo { background: #FDECEC; color: #7A1F1F; border-radius: 6px; padding: 0 6px; font-size: 14px; }
+footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+
+h3 { font-size: 17px; margin: 18px 0 2px; }
